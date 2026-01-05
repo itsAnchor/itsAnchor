@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**itsAnchor/itsAnchor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Anchor, I’m currently learning web development.
 
-Here are some ideas to get you started:
+If a silly or useful idea pops into my head, chances are I’ll build it and ship it.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current focus:  
+- Learning through real-world projects 🛠️  
+- Improving problem-solving  
+
+Fun Facts:  
+- I experiment with new ideas 💡  
+- I learn by building 🛠️
+- I Love anime 👒
+
